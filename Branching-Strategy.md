@@ -15,3 +15,14 @@ Whenever we are dealing with production hotfixes, we are able to create a `hotfi
 If we want to do release updates, we should create a branch called `release/*`, where the `*` is the story number. This release branch is similar to a feature development.
 
 A release branch is created from develop to master for the code to be pushed from staging/development into production.
+
+tl;dr
+
+Feature
+- `feature/*`
+
+Bugfix
+- `bugfix/*`
+
+Release
+- `release/*`
