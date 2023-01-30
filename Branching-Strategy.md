@@ -26,3 +26,30 @@ Bugfix
 
 Release
 - `release/*`
+
+
+***
+
+
+## Commit comments/messages
+
+**Type Prefixes**
+
+* ADD: Used for new implementations
+* CHANGE: Used for enhancements or changes to an existing implementations
+* FIX: Used for fixes to existing implementations
+
+Examples:
+* Good Example
+MD-1234:ADD: Implemented dynamic forms library
+
+* Bad Example
+MD-1234 : ADD : Implemented dynamic forms library
+
+Commit comments/messages should explain the changes made to the code base and should contain proper definition of functional area.
+
+**Pull Requests**
+
+When a pull request is created for a brief code review or has still work to do, the pull request title should have the tag **WIP** before the rest of the text.
+
+Example: **WIP:MD-1234:ADD: Implemented dynamic forms library**
