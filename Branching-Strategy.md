@@ -53,3 +53,9 @@ Commit comments/messages should explain the changes made to the code base and sh
 When a pull request is created for a brief code review or has still work to do, the pull request title should have the tag **WIP** before the rest of the text.
 
 Example: **WIP:MD-1234:ADD: Implemented dynamic forms library**
+
+Pull requests should have all the information required populated.
+- Assignee
+- Reviewers
+- Labels
+- Assigned story
