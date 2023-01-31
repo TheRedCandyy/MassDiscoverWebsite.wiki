@@ -48,7 +48,7 @@ MD-1234 : ADD : Implemented dynamic forms library
 
 Commit comments/messages should explain the changes made to the code base and should contain proper definition of functional area.
 
-**Pull Requests**
+## Pull Requests
 
 When a pull request is created for a brief code review or has still work to do, the pull request title should have the tag **WIP** before the rest of the text.
 
