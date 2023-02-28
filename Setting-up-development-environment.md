@@ -8,4 +8,5 @@ In order to setup the development environment there are a couple of steps that n
 ***
 
 `npm run start` - This starts the web server.
+
 `npm run tailwind:css` - This compiles and watches the tailwindcss.
